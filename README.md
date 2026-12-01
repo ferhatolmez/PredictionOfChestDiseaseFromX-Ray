@@ -140,3 +140,4 @@ The style check and the tests run automatically on **Ubuntu and Windows** with G
 ## Mathematics
 
 [`docs/math_in_this_project.md`](docs/math_in_this_project.md) explains the linear algebra, probability, statistics and calculus behind the code (convolution as an inner product, gradient norm, CDF, softmax, chain rule / backpropagation) and links every concept to where it is used.
+FERHAT ÖLMEZ
